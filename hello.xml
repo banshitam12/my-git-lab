@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <message>
+<<<<<<< HEAD
   <greeting>Hello from Master branch</greeting>
   <author>Master Developer</author>
   <timestamp>2025-08-10</timestamp>
 </message>
+=======
+   <greeting>Hello from GitWork branch</greeting>
+   <author>Branch Developer</author>
+ </message>
+>>>>>>> GitWork
